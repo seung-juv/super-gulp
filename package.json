@@ -24,7 +24,7 @@
     "gulp-gh-pages": "^0.5.4",
     "gulp-image": "^6.2.1",
     "gulp-sass": "^4.1.0",
-    "node-sass": "^4.14.1",
+    "node-sass": "^9.0.0",
     "uglifyify": "^5.0.2"
   },
   "devDependencies": {
